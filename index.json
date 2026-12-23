@@ -13,7 +13,7 @@
       "author": "PaperKito",
       "icon": "icons/arknights-endfield.png",
       "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEusHnM9Pd0y8Vp+91s0jJjVuHVmi7zU1Ni75Lj+soul6IMJ9/1EN7ng7F1EHU4jEoWo2rxUKEnjFcRI8DbgVYcQ==",
-      "version": "1.0.1",
+      "version": "1.0.1.1",
       "api": 1,
       "capabilities": {
         "launch": true,
@@ -25,8 +25,8 @@
         "communityAutoSign": true
       },
       "repo": "https://github.com/Arietta-GamePacks/Arknights-Endfield",
-      "download": "https://github.com/Arietta-GamePacks/Arknights-Endfield/releases/download/v1.0.1/arknights-endfield-1.0.1.zip",
-      "sha256": "6a22d5b83fcfebe1e69142f08bdf66eb61d646c86d4169cf9b2a90720a661a6b"
+      "download": "https://github.com/Arietta-GamePacks/Arknights-Endfield/releases/download/V1.0.1.1/arknights-endfield-1.0.1.1.zip",
+      "sha256": "1923e71a9222282a788bd21814d24c2e1a7452e63176a7f7dc766f4b941de15e"
     },
     {
       "id": "silver-palace",
