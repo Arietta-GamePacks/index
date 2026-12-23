@@ -52,8 +52,8 @@
         "communityAutoSign": false
       },
       "repo": "https://github.com/Arietta-GamePacks/SilverPalace",
-      "download": "https://github.com/Arietta-GamePacks/SilverPalace/releases/download/v1.0.0/silver-palace-1.0.0.zip",
-      "sha256": "75019effea83f49529a202e63be6d73cd86fb3518e14168c06f3c9434b4e99f2"
+      "download": "https://github.com/Arietta-GamePacks/SilverPalace/releases/download/v0.1/silver-palace-1.0.0.zip",
+      "sha256": "c358761fda6433249f3e18e30d97f84b12529d63d49c13507734e0b0c3fbe365"
     }
   ]
 }
