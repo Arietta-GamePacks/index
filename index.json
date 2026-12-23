@@ -27,6 +27,33 @@
       "repo": "https://github.com/Arietta-GamePacks/Arknights-Endfield",
       "download": "https://github.com/Arietta-GamePacks/Arknights-Endfield/releases/download/v1.0.1/arknights-endfield-1.0.1.zip",
       "sha256": "6a22d5b83fcfebe1e69142f08bdf66eb61d646c86d4169cf9b2a90720a661a6b"
+    },
+    {
+      "id": "silver-palace",
+      "names": {
+        "zh-Hans": "白银之城",
+        "zh-Hant": "白銀之城",
+        "en": "Silver Palace",
+        "ja": "シルバーパレス",
+        "ko": "실버 팰리스"
+      },
+      "author": "PaperKito",
+      "icon": "icons/silver-palace.png",
+      "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEW9K5+QG1BZD0gflwSQ/DZlVUrexqnw7Dv+/9X7BLmqxCCaYtM163vsvLt78nMlAxIcRZep/lb+poZCnq1A3TIg==",
+      "version": "1.0.0",
+      "api": 1,
+      "capabilities": {
+        "launch": true,
+        "gacha": true,
+        "settings": false,
+        "update": false,
+        "accounts": false,
+        "community": false,
+        "communityAutoSign": false
+      },
+      "repo": "https://github.com/Arietta-GamePacks/SilverPalace",
+      "download": "https://github.com/Arietta-GamePacks/SilverPalace/releases/download/v1.0.0/silver-palace-1.0.0.zip",
+      "sha256": "75019effea83f49529a202e63be6d73cd86fb3518e14168c06f3c9434b4e99f2"
     }
   ]
 }
