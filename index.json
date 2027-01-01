@@ -54,6 +54,33 @@
       "repo": "https://github.com/Arietta-GamePacks/SilverPalace",
       "download": "https://github.com/Arietta-GamePacks/SilverPalace/releases/download/v0.1/silver-palace-1.0.0.zip",
       "sha256": "c358761fda6433249f3e18e30d97f84b12529d63d49c13507734e0b0c3fbe365"
+    },
+    {
+      "id": "arknights",
+      "names": {
+        "zh-Hans": "明日方舟",
+        "zh-Hant": "明日方舟",
+        "en": "Arknights",
+        "ja": "アークナイツ",
+        "ko": "명일방주"
+      },
+      "author": "haidiyue-1",
+      "icon": "icons/arknights.png",
+      "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEGRicQgldxb9FX3OhCUtIxZtITSVm/A1/fEwKAg1bRr9LtJ936pu1othjBTuEHpHu/jsa+Fi2B5hlNhK0FbGkSw==",
+      "version": "1.0.0",
+      "api": 1,
+      "capabilities": {
+        "launch": true,
+        "gacha": false,
+        "settings": false,
+        "update": false,
+        "accounts": false,
+        "community": false,
+        "communityAutoSign": false
+      },
+      "repo": "https://github.com/haidiyue-1/Arknights",
+      "download": "https://github.com/haidiyue-1/Arknights/releases/download/v1.0.0/arknights-1.0.0.zip",
+      "sha256": "62aea1b5b0f6503ef1a6ed0d11f9277109ae01ee05f5798a865ecef331b1b8f5"
     }
   ]
 }
