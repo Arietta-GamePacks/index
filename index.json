@@ -54,6 +54,33 @@
       "repo": "https://github.com/Arietta-GamePacks/SilverPalace",
       "download": "https://github.com/Arietta-GamePacks/SilverPalace/releases/download/v1.0.0/silver-palace-1.0.0.zip",
       "sha256": "909626466328a9af62ac5467a16942407f36391151cb02f83e94657b9783735f"
+    },
+    {
+      "id": "neverness-to-everness",
+      "names": {
+        "zh-Hans": "异环",
+        "zh-Hant": "異環",
+        "en": "Neverness to Everness",
+        "ja": "Neverness to Everness",
+        "ko": "Neverness to Everness"
+      },
+      "author": "haidiyue-1",
+      "icon": "icons/neverness-to-everness.png",
+      "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEGRicQgldxb9FX3OhCUtIxZtITSVm/A1/fEwKAg1bRr9LtJ936pu1othjBTuEHpHu/jsa+Fi2B5hlNhK0FbGkSw==",
+      "version": "1.1.0",
+      "api": 1,
+      "capabilities": {
+        "launch": true,
+        "gacha": true,
+        "settings": false,
+        "update": false,
+        "accounts": true,
+        "community": true,
+        "communityAutoSign": true
+      },
+      "repo": "https://github.com/haidiyue-1/NevernessToEverness",
+      "download": "https://github.com/haidiyue-1/NevernessToEverness/releases/download/v1.1.0/neverness-to-everness-1.1.0.zip",
+      "sha256": "867ea1f25a99e381d377d2b3771571703f16ea19cd5958bc9cd0614e3f3d0810"
     }
   ]
 }
